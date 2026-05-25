@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+myenv/
+env/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Audio temp files
+temp.wav
+*.wav
+
+# Database (auto-created)
+mcp_server/orders.db
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+logs/
+
+# Markdown (except PROJECT_OVERVIEW.md)
+*.md
+!PROJECT_OVERVIEW.md
+

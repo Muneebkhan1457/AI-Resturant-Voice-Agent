@@ -1,0 +1,11 @@
+faster-whisper
+kokoro
+sounddevice
+soundfile
+langchain-mistralai
+langchain-core
+python-dotenv
+numpy
+fastmcp
+langchain-mcp-adapters
+streamlit
